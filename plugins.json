@@ -2,12 +2,12 @@
   {
     "repository": "https://github.com/DDDASHXD/backtick-plugin-calendar",
     "category": "Productivity",
-    "hash": "6aaea01d0581679416b42fd6d99891bac43e4c05d58ae86b5d67479fd04f55e7",
+    "hash": "e8cac45d2e8dd16a38349e92589337fb23dd9954670708c343bf2958767a99d8",
     "m": {
-      "apiVersion": 1,
+      "apiVersion": 2,
       "id": "backtick.calendar",
       "name": "Calendar",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "author": "DDDASHXD",
       "description": "Browse dated note titles and calendar events by month. Optional automation reads a local Docker demo feed on a schedule and when notes are created.",
       "license": "UNLICENSED",
@@ -17,6 +17,28 @@
         "storage",
         "network",
         "automation"
+      ],
+      "settings": [
+        {
+          "scope": "instance",
+          "custom": false,
+          "fields": [
+            {
+              "name": "fallback",
+              "label": "Include undated notes by modification date",
+              "type": "boolean"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "events",
+          "label": "Import calendar events",
+          "scope": "workspace",
+          "method": "GET",
+          "url": "http://calendar-feed:8080/events"
+        }
       ],
       "collections": [
         {
@@ -29,25 +51,29 @@
       "commands": [],
       "syntax": [],
       "view": "Open calendar",
+      "presentation": {
+        "scope": "workspace",
+        "icon": "calendar"
+      },
       "extensions": [],
       "jobs": {
         "minutes": 15,
         "events": [
           "note.created"
         ],
-        "endpoint": "http://calendar-feed:8080/events"
+        "action": "events"
       }
     }
   },
   {
     "repository": "https://github.com/DDDASHXD/backtick-plugin-chat",
     "category": "Collaboration",
-    "hash": "03177a7e4d55518388d773690291f1b753b6f5eb4a2d9ae4511c3af89578982e",
+    "hash": "909b0664c8bc74aa945e5a4964fb6f2e4c8bc1fd9d4edd08ec1a02d514f8356a",
     "m": {
-      "apiVersion": 1,
+      "apiVersion": 2,
       "id": "backtick.chat",
       "name": "Chat",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "author": "DDDASHXD",
       "description": "Exchange messages in workspace channels. Set a display nickname under My settings. Messages refresh every two seconds.",
       "license": "UNLICENSED",
@@ -55,6 +81,33 @@
       "permissions": [
         "storage"
       ],
+      "settings": [
+        {
+          "scope": "personal",
+          "custom": true,
+          "fields": [
+            {
+              "name": "nickname",
+              "label": "Display nickname",
+              "type": "text",
+              "maxLength": 40
+            }
+          ]
+        },
+        {
+          "scope": "workspace",
+          "custom": false,
+          "fields": [
+            {
+              "name": "welcome",
+              "label": "Channel welcome message",
+              "type": "text",
+              "maxLength": 200
+            }
+          ]
+        }
+      ],
+      "actions": [],
       "collections": [
         {
           "name": "channels",
@@ -72,20 +125,24 @@
       "commands": [],
       "syntax": [],
       "view": "Open chat",
+      "presentation": {
+        "scope": "workspace",
+        "icon": "chat"
+      },
       "extensions": []
     }
   },
   {
     "repository": "https://github.com/DDDASHXD/backtick-plugin-kanban",
     "category": "Note views",
-    "hash": "85a242811f7f950ec75854be374d6ac642c29703c6fb685416acf4c229daea3b",
+    "hash": "7be94c521c8d5b495f61c17a7ba529ce47e38297d7f2392b67751f0274e14eca",
     "m": {
-      "apiVersion": 1,
+      "apiVersion": 2,
       "id": "backtick.kanban",
       "name": "Kanban",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "author": "DDDASHXD",
-      "description": "Use level-two headings for columns and Markdown checkboxes for cards. Move a card to update the shared note. Import .board text files to preview them.",
+      "description": "Turn Markdown headings into columns. Add cards and move them between columns to update the shared note.",
       "license": "UNLICENSED",
       "repository": "https://github.com/DDDASHXD/backtick-plugin-kanban",
       "permissions": [
@@ -93,6 +150,8 @@
         "editor.write",
         "files"
       ],
+      "settings": [],
+      "actions": [],
       "collections": [],
       "commands": [
         {
@@ -102,6 +161,10 @@
       ],
       "syntax": [],
       "view": "Open Kanban",
+      "presentation": {
+        "scope": "note",
+        "icon": "board"
+      },
       "extensions": [
         "board"
       ]
@@ -110,17 +173,19 @@
   {
     "repository": "https://github.com/DDDASHXD/backtick-plugin-nord",
     "category": "Themes",
-    "hash": "53f26072360f47727c360bdc02981c52d140deaa58d9af49e1c98b6ea91ea302",
+    "hash": "f8f4815b58ffaf3d2a2faef176fb5b690857517ffa932af15423d5e322a75f44",
     "m": {
-      "apiVersion": 1,
+      "apiVersion": 2,
       "id": "backtick.nord",
       "name": "Nord",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "author": "DDDASHXD",
       "description": "Choose Use theme for a dark blue workspace and editor palette.",
       "license": "UNLICENSED",
       "repository": "https://github.com/DDDASHXD/backtick-plugin-nord",
       "permissions": [],
+      "settings": [],
+      "actions": [],
       "collections": [],
       "theme": {
         "background": "#2e3440",
@@ -142,12 +207,12 @@
   {
     "repository": "https://github.com/DDDASHXD/backtick-plugin-todos",
     "category": "Note views",
-    "hash": "57c9f1605126bfc62f02838bec8fa26c4f97de52a9d99f3ba8e0c2e39dc577f2",
+    "hash": "000abfd7a50ef9fd20e38f5e95fe6a3e5e0779ff31398fd82b1b3149a3be85f3",
     "m": {
-      "apiVersion": 1,
+      "apiVersion": 2,
       "id": "backtick.todos",
       "name": "Enhanced Todos",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "author": "DDDASHXD",
       "description": "Insert tasks and flag priority lines with !todo. Open the task list to check off tasks in the active Markdown note.",
       "license": "UNLICENSED",
@@ -156,6 +221,8 @@
         "editor.read",
         "editor.write"
       ],
+      "settings": [],
+      "actions": [],
       "collections": [],
       "commands": [
         {
@@ -174,6 +241,11 @@
         }
       ],
       "view": "Open task list",
+      "presentation": {
+        "title": "Tasks",
+        "scope": "note",
+        "icon": "tasks"
+      },
       "extensions": []
     }
   }
