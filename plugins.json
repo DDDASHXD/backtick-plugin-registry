@@ -2,22 +2,23 @@
   {
     "repository": "https://github.com/DDDASHXD/backtick-plugin-calendar",
     "category": "Productivity",
-    "hash": "e8cac45d2e8dd16a38349e92589337fb23dd9954670708c343bf2958767a99d8",
+    "hash": "55d4b407d4f3e7fa170076528fbcfa5fdf4b8b8f90089330728a0d977fca0ce3",
     "m": {
-      "apiVersion": 2,
+      "apiVersion": 3,
       "id": "backtick.calendar",
       "name": "Calendar",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "author": "DDDASHXD",
       "description": "Browse dated note titles and calendar events by month. Optional automation reads a local Docker demo feed on a schedule and when notes are created.",
       "license": "UNLICENSED",
       "repository": "https://github.com/DDDASHXD/backtick-plugin-calendar",
-      "permissions": [
-        "notes.read",
-        "storage",
-        "network",
-        "automation"
+      "scopes": [
+        "workspace"
       ],
+      "client": false,
+      "server": false,
+      "restart": false,
+      "replaces": [],
       "settings": [
         {
           "scope": "instance",
@@ -63,24 +64,29 @@
         ],
         "action": "events"
       }
-    }
+    },
+    "changes": "Migrated to API 3. Requires the extension architecture branch."
   },
   {
     "repository": "https://github.com/DDDASHXD/backtick-plugin-chat",
     "category": "Collaboration",
-    "hash": "909b0664c8bc74aa945e5a4964fb6f2e4c8bc1fd9d4edd08ec1a02d514f8356a",
+    "hash": "fe6071c5db375e32e0df349ba1fc88653ae49854c107549ec7dc30ba0bcc20b3",
     "m": {
-      "apiVersion": 2,
+      "apiVersion": 3,
       "id": "backtick.chat",
       "name": "Chat",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "author": "DDDASHXD",
       "description": "Exchange messages in workspace channels. Set a display nickname under My settings. Messages refresh every two seconds.",
       "license": "UNLICENSED",
       "repository": "https://github.com/DDDASHXD/backtick-plugin-chat",
-      "permissions": [
-        "storage"
+      "scopes": [
+        "workspace"
       ],
+      "client": false,
+      "server": false,
+      "restart": false,
+      "replaces": [],
       "settings": [
         {
           "scope": "personal",
@@ -130,26 +136,29 @@
         "icon": "chat"
       },
       "extensions": []
-    }
+    },
+    "changes": "Migrated to API 3. Requires the extension architecture branch."
   },
   {
     "repository": "https://github.com/DDDASHXD/backtick-plugin-kanban",
     "category": "Note views",
-    "hash": "7be94c521c8d5b495f61c17a7ba529ce47e38297d7f2392b67751f0274e14eca",
+    "hash": "aaa1977c08b134cfa897cbf99d364734855c4a4560aaec635a5433bb23d1a69b",
     "m": {
-      "apiVersion": 2,
+      "apiVersion": 3,
       "id": "backtick.kanban",
       "name": "Kanban",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "author": "DDDASHXD",
       "description": "Turn Markdown headings into columns. Add cards and move them between columns to update the shared note.",
       "license": "UNLICENSED",
       "repository": "https://github.com/DDDASHXD/backtick-plugin-kanban",
-      "permissions": [
-        "editor.read",
-        "editor.write",
-        "files"
+      "scopes": [
+        "workspace"
       ],
+      "client": false,
+      "server": false,
+      "restart": false,
+      "replaces": [],
       "settings": [],
       "actions": [],
       "collections": [],
@@ -168,22 +177,29 @@
       "extensions": [
         "board"
       ]
-    }
+    },
+    "changes": "Migrated to API 3. Requires the extension architecture branch."
   },
   {
     "repository": "https://github.com/DDDASHXD/backtick-plugin-nord",
     "category": "Themes",
-    "hash": "f8f4815b58ffaf3d2a2faef176fb5b690857517ffa932af15423d5e322a75f44",
+    "hash": "4eb0bf3ff146d7fa13febe574229ef6b647cd945a6d1ac004ecdcf55ed699914",
     "m": {
-      "apiVersion": 2,
+      "apiVersion": 3,
       "id": "backtick.nord",
       "name": "Nord",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "author": "DDDASHXD",
       "description": "Choose Use theme for a dark blue workspace and editor palette.",
       "license": "UNLICENSED",
       "repository": "https://github.com/DDDASHXD/backtick-plugin-nord",
-      "permissions": [],
+      "scopes": [
+        "personal"
+      ],
+      "client": false,
+      "server": false,
+      "restart": false,
+      "replaces": [],
       "settings": [],
       "actions": [],
       "collections": [],
@@ -202,25 +218,29 @@
       "commands": [],
       "syntax": [],
       "extensions": []
-    }
+    },
+    "changes": "Migrated to API 3. Requires the extension architecture branch."
   },
   {
     "repository": "https://github.com/DDDASHXD/backtick-plugin-todos",
     "category": "Note views",
-    "hash": "000abfd7a50ef9fd20e38f5e95fe6a3e5e0779ff31398fd82b1b3149a3be85f3",
+    "hash": "3fc986ea86dc6da77a234d392068affd7e86e28d056893d312c92078851fd47f",
     "m": {
-      "apiVersion": 2,
+      "apiVersion": 3,
       "id": "backtick.todos",
       "name": "Enhanced Todos",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "author": "DDDASHXD",
       "description": "Insert tasks and flag priority lines with !todo. Open the task list to check off tasks in the active Markdown note.",
       "license": "UNLICENSED",
       "repository": "https://github.com/DDDASHXD/backtick-plugin-todos",
-      "permissions": [
-        "editor.read",
-        "editor.write"
+      "scopes": [
+        "personal"
       ],
+      "client": false,
+      "server": false,
+      "restart": false,
+      "replaces": [],
       "settings": [],
       "actions": [],
       "collections": [],
@@ -247,6 +267,117 @@
         "icon": "tasks"
       },
       "extensions": []
-    }
+    },
+    "changes": "Migrated to API 3. Requires the extension architecture branch."
+  },
+  {
+    "repository": "https://github.com/DDDASHXD/backtick-plugin-floating-navigation",
+    "category": "Navigation",
+    "hash": "28698769a2994ef6a1f0547406df3f1733d5b2c9a680351305608aa71f5fa5e6",
+    "m": {
+      "apiVersion": 3,
+      "id": "backtick.floating-navigation",
+      "name": "Floating Navigation",
+      "version": "1.0.0",
+      "author": "DDDASHXD",
+      "description": "Replace the mobile navigation bar with a floating dock. Choose its position and shortcuts in personal settings.",
+      "license": "UNLICENSED",
+      "repository": "https://github.com/DDDASHXD/backtick-plugin-floating-navigation",
+      "scopes": [
+        "personal"
+      ],
+      "client": true,
+      "server": false,
+      "restart": false,
+      "replaces": [
+        "mobile-navigation"
+      ],
+      "settings": [
+        {
+          "scope": "personal",
+          "custom": false,
+          "fields": [
+            {
+              "name": "top",
+              "label": "Position at the top",
+              "type": "boolean"
+            },
+            {
+              "name": "activity",
+              "label": "Show activity instead of bookmarks",
+              "type": "boolean"
+            },
+            {
+              "name": "notifications",
+              "label": "Include notifications",
+              "type": "boolean"
+            }
+          ]
+        }
+      ],
+      "actions": [],
+      "collections": [],
+      "commands": [],
+      "syntax": [],
+      "extensions": []
+    },
+    "changes": "Initial release for Backtick API 3."
+  },
+  {
+    "repository": "https://github.com/DDDASHXD/backtick-plugin-command-center",
+    "category": "Productivity",
+    "hash": "18d5c11db500ad5ecdc44762b14c55b64d4fc23d0646c9d89321d9b3a07b5c07",
+    "m": {
+      "apiVersion": 3,
+      "id": "backtick.command-center",
+      "name": "Command Center",
+      "version": "1.0.0",
+      "author": "DDDASHXD",
+      "description": "A personal dashboard of recent notes, workspace activity and shortcuts.",
+      "license": "UNLICENSED",
+      "repository": "https://github.com/DDDASHXD/backtick-plugin-command-center",
+      "scopes": [
+        "personal",
+        "workspace"
+      ],
+      "client": false,
+      "server": true,
+      "restart": false,
+      "replaces": [],
+      "settings": [
+        {
+          "scope": "personal",
+          "custom": false,
+          "fields": [
+            {
+              "name": "limit",
+              "label": "Recent notes (1–20)",
+              "type": "number"
+            },
+            {
+              "name": "compact",
+              "label": "Hide activity chart",
+              "type": "boolean"
+            },
+            {
+              "name": "shortcut",
+              "label": "Extra shortcut (workspace-relative path)",
+              "type": "text"
+            }
+          ]
+        }
+      ],
+      "actions": [],
+      "collections": [],
+      "commands": [],
+      "syntax": [],
+      "view": "Open Command Center",
+      "presentation": {
+        "scope": "workspace",
+        "icon": "board"
+      },
+      "extensions": []
+    },
+    "changes": "Initial release for Backtick API 3."
   }
 ]
