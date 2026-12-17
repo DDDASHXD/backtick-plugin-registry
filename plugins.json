@@ -2,13 +2,13 @@
   {
     "repository": "https://github.com/DDDASHXD/backtick-plugin-calendar",
     "category": "Productivity",
-    "hash": "55d4b407d4f3e7fa170076528fbcfa5fdf4b8b8f90089330728a0d977fca0ce3",
+    "hash": "91a83ae0de6d7dcb65b9b10c173257d6ec8048911ba731dd453a404ae953ffdd",
     "m": {
       "apiVersion": 3,
       "id": "backtick.calendar",
       "name": "Calendar",
-      "version": "3.0.0",
-      "author": "DDDASHXD",
+      "version": "3.0.1",
+      "author": "SKXV",
       "description": "Browse dated note titles and calendar events by month. Optional automation reads a local Docker demo feed on a schedule and when notes are created.",
       "license": "UNLICENSED",
       "repository": "https://github.com/DDDASHXD/backtick-plugin-calendar",
@@ -65,18 +65,18 @@
         "action": "events"
       }
     },
-    "changes": "Migrated to API 3. Requires the extension architecture branch."
+    "changes": "Updated author credit to SKXV."
   },
   {
     "repository": "https://github.com/DDDASHXD/backtick-plugin-chat",
     "category": "Collaboration",
-    "hash": "fe6071c5db375e32e0df349ba1fc88653ae49854c107549ec7dc30ba0bcc20b3",
+    "hash": "8b4d06c2521e955501fe094dd03170ca43f78b535206bbf0800e32d315a32160",
     "m": {
       "apiVersion": 3,
       "id": "backtick.chat",
       "name": "Chat",
-      "version": "3.0.0",
-      "author": "DDDASHXD",
+      "version": "3.0.1",
+      "author": "SKXV",
       "description": "Exchange messages in workspace channels. Set a display nickname under My settings. Messages refresh every two seconds.",
       "license": "UNLICENSED",
       "repository": "https://github.com/DDDASHXD/backtick-plugin-chat",
@@ -137,18 +137,18 @@
       },
       "extensions": []
     },
-    "changes": "Migrated to API 3. Requires the extension architecture branch."
+    "changes": "Updated author credit to SKXV."
   },
   {
     "repository": "https://github.com/DDDASHXD/backtick-plugin-kanban",
     "category": "Note views",
-    "hash": "aaa1977c08b134cfa897cbf99d364734855c4a4560aaec635a5433bb23d1a69b",
+    "hash": "059c7e8067c7a829cea55088078b75784cecb4e7e0498430f55b9ac9c5592357",
     "m": {
       "apiVersion": 3,
       "id": "backtick.kanban",
       "name": "Kanban",
-      "version": "3.0.0",
-      "author": "DDDASHXD",
+      "version": "3.0.1",
+      "author": "SKXV",
       "description": "Turn Markdown headings into columns. Add cards and move them between columns to update the shared note.",
       "license": "UNLICENSED",
       "repository": "https://github.com/DDDASHXD/backtick-plugin-kanban",
@@ -178,18 +178,18 @@
         "board"
       ]
     },
-    "changes": "Migrated to API 3. Requires the extension architecture branch."
+    "changes": "Updated author credit to SKXV."
   },
   {
     "repository": "https://github.com/DDDASHXD/backtick-plugin-nord",
     "category": "Themes",
-    "hash": "4eb0bf3ff146d7fa13febe574229ef6b647cd945a6d1ac004ecdcf55ed699914",
+    "hash": "36abaad550bd2bdcc1176ceb5527bbd1abdd9c0890058f68f2fdffac3725b123",
     "m": {
       "apiVersion": 3,
       "id": "backtick.nord",
       "name": "Nord",
-      "version": "3.0.0",
-      "author": "DDDASHXD",
+      "version": "3.0.1",
+      "author": "SKXV",
       "description": "Choose Use theme for a dark blue workspace and editor palette.",
       "license": "UNLICENSED",
       "repository": "https://github.com/DDDASHXD/backtick-plugin-nord",
@@ -219,18 +219,18 @@
       "syntax": [],
       "extensions": []
     },
-    "changes": "Migrated to API 3. Requires the extension architecture branch."
+    "changes": "Updated author credit to SKXV."
   },
   {
     "repository": "https://github.com/DDDASHXD/backtick-plugin-todos",
     "category": "Note views",
-    "hash": "3fc986ea86dc6da77a234d392068affd7e86e28d056893d312c92078851fd47f",
+    "hash": "1ce99facf11184c282b01c78361364b8f9d3d1fb136b03418a45233ee0685377",
     "m": {
       "apiVersion": 3,
       "id": "backtick.todos",
       "name": "Enhanced Todos",
-      "version": "3.0.0",
-      "author": "DDDASHXD",
+      "version": "3.0.1",
+      "author": "SKXV",
       "description": "Insert tasks and flag priority lines with !todo. Open the task list to check off tasks in the active Markdown note.",
       "license": "UNLICENSED",
       "repository": "https://github.com/DDDASHXD/backtick-plugin-todos",
@@ -268,18 +268,18 @@
       },
       "extensions": []
     },
-    "changes": "Migrated to API 3. Requires the extension architecture branch."
+    "changes": "Updated author credit to SKXV."
   },
   {
     "repository": "https://github.com/DDDASHXD/backtick-plugin-floating-navigation",
     "category": "Navigation",
-    "hash": "28698769a2994ef6a1f0547406df3f1733d5b2c9a680351305608aa71f5fa5e6",
+    "hash": "54deec9a5440d56245911c911cf2735eb4af6e36d321f7deed3f4b285dcde637",
     "m": {
       "apiVersion": 3,
       "id": "backtick.floating-navigation",
       "name": "Floating Navigation",
-      "version": "1.0.0",
-      "author": "DDDASHXD",
+      "version": "1.0.1",
+      "author": "SKXV",
       "description": "Replace the mobile navigation bar with a floating dock. Choose its position and shortcuts in personal settings.",
       "license": "UNLICENSED",
       "repository": "https://github.com/DDDASHXD/backtick-plugin-floating-navigation",
@@ -321,18 +321,18 @@
       "syntax": [],
       "extensions": []
     },
-    "changes": "Initial release for Backtick API 3."
+    "changes": "Updated author credit to SKXV."
   },
   {
     "repository": "https://github.com/DDDASHXD/backtick-plugin-command-center",
     "category": "Productivity",
-    "hash": "18d5c11db500ad5ecdc44762b14c55b64d4fc23d0646c9d89321d9b3a07b5c07",
+    "hash": "b4b60689ec2d21ba7d70e64c0964cb2ea88f5cf1cb2a4330314091f22fad4857",
     "m": {
       "apiVersion": 3,
       "id": "backtick.command-center",
       "name": "Command Center",
-      "version": "1.0.0",
-      "author": "DDDASHXD",
+      "version": "1.0.1",
+      "author": "SKXV",
       "description": "A personal dashboard of recent notes, workspace activity and shortcuts.",
       "license": "UNLICENSED",
       "repository": "https://github.com/DDDASHXD/backtick-plugin-command-center",
@@ -378,6 +378,6 @@
       },
       "extensions": []
     },
-    "changes": "Initial release for Backtick API 3."
+    "changes": "Updated author credit to SKXV."
   }
 ]
